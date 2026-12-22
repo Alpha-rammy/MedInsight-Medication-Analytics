@@ -181,7 +181,7 @@ These measures supported patient segmentation, utilisation comparisons and expen
 
 📊 Dashboard 1 — Executive Overview
 
-"MedInsight Executive Overview" (images/Med_overview.png)
+![Executive Overview](images/Med_overview.png)
 
 The Executive Overview provides stakeholders with a high-level summary of medication activity and expenditure.
 
@@ -206,7 +206,7 @@ The dashboard brings together key performance indicators, expenditure trends, me
 
 👥 Dashboard 2 — Patient Segmentation & Utilisation
 
-"Patient Segmentation Dashboard" (images/patient_segmentation.png)
+![Patient Segmentation & Utilisation](images/Segmentation%20%26%20Utilisation.png)
 
 This dashboard explores how medication utilisation and recorded expenditure vary across patient groups.
 
@@ -243,7 +243,7 @@ The high-utilisation cohort may therefore warrant further investigation alongsid
 
 📈 Dashboard 3 — Medication Trends & Cost
 
-"Medication Trends and Cost Dashboard" (images/medication_trends_cost.png)
+![Cost & Trend Analysis](images/Cost%20%26%20Trend%20Analysis.png)
 
 This dashboard focuses on how medication expenditure and activity change over time.
 
