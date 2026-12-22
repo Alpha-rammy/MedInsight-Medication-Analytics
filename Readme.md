@@ -2,7 +2,7 @@
 
 Exploring Patient Medication Utilisation, Expenditure Variation and Cost Trends Using Power BI
 
-"Executive Overview" (images/executive_overview.png)
+"Executive Overview" (images/Med_overview.png)
 
 Tools: Power BI • DAX • Power Query • Data Modelling • Healthcare Analytics
 
